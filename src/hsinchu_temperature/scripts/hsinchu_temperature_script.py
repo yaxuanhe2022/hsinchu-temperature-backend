@@ -1,4 +1,4 @@
-"""CLI script for the hsinchu_temperature package. This will be called on the command line"""
+"""Command-line interface for the Hsinchu temperature package."""
 
 import click
 
