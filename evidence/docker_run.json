@@ -1,0 +1,14 @@
+[
+  {
+    "year": 2025,
+    "mean_temperature": 19.0,
+    "warm_days": 0,
+    "observed_days": 30
+  },
+  {
+    "year": 2026,
+    "mean_temperature": 20.0,
+    "warm_days": 10,
+    "observed_days": 30
+  }
+]

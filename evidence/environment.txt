@@ -1,0 +1,14 @@
+Local Python version:
+Python 3.12.10
+Docker version:
+Docker version 29.10.1, build c48360f
+Local commit SHA:
+f3e1d044f623ba3e66235fd2be1268e64df9033c
+Backend release commit SHA:
+80f9ff1686caffbcfa95774eff3c80861154a209
+Input CSV SHA256:
+b3a82de5de3beee82d73aad2701ab4646cb4a1856794da0c28d2c7983e0b2dc7  data/sample_valid.csv
+Docker image:
+yaxuanhe/hsinchu-temperature:0.2.0
+Docker Python version:
+Python 3.10.22

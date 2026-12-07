@@ -254,3 +254,30 @@ The preprocessing script was rerun and produced 810 daily observations identical
 ## 12. Reflection
 
 See `REFLECTION.md` for lessons learned and plans for applying the 3R practices to future research.
+
+## 13. Verification Evidence
+
+The following files document the verification of repeatability and replicability using the same synthetic input dataset.
+
+| Evidence | File |
+|---|---|
+| First local execution | [local_run_1.json](evidence/local_run_1.json) |
+| Second local execution | [local_run_2.json](evidence/local_run_2.json) |
+| Docker execution | [docker_run.json](evidence/docker_run.json) |
+| Comparison results | [comparison.txt](evidence/comparison.txt) |
+| Environment and version information | [environment.txt](evidence/environment.txt) |
+
+Both repeatability and replicability checks passed, with identical outputs across all three executions.
+
+### CI/CD and Release Evidence
+
+- [GitHub Actions](https://github.com/yaxuanhe2022/hsinchu-temperature-backend/actions)
+- [Backend Git Tag v0.2.0](https://github.com/yaxuanhe2022/hsinchu-temperature-backend/tree/v0.2.0)
+- [Docker Hub Release 0.2.0](https://hub.docker.com/r/yaxuanhe/hsinchu-temperature/tags)
+- [Frontend Git Tag v1.0.0](https://github.com/yaxuanhe2022/hsinchu-temperature-frontend/tree/v1.0.0)
+
+### Configuration
+
+The `.env.example` file provides an example backend URL for local frontend development. Local `.env` files are excluded from version control.
+
+Docker Compose configures the internal backend URL directly, so no `.env` file is required to run the application.
